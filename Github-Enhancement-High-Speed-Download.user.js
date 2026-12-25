@@ -14,8 +14,8 @@
 // @match        *://bgithub.xyz/*
 // @homepageURL  https://github.com/BlackV5/Github-Enhancement
 // @supportURL   https://github.com/BlackV5/Github-Enhancement/issues
-// @downloadURL  https://raw.githubusercontent.com/BlackV5/Github-Enhancement/main/Github-Enhancement-High-Speed-Download.user.js
-// @updateURL    https://raw.githubusercontent.com/BlackV5/Github-Enhancement/main/Github-Enhancement-High-Speed-Download.user.js
+// @downloadURL  https://raw.githubusercontent.com/BlackV5/Github-Enhancement/refs/heads/main/Github-Enhancement-High-Speed-Download.user.js
+// @updateURL    https://raw.githubusercontent.com/BlackV5/Github-Enhancement/refs/heads/main/Github-Enhancement-High-Speed-Download.user.js
 // @grant        GM_registerMenuCommand
 // @grant        GM_unregisterMenuCommand
 // @grant        GM_getValue

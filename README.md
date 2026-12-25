@@ -1,6 +1,6 @@
 # Github 增强 - 高速下载 (gh-proxy)
 
-[![点击安装到 Tampermonkey](https://img.shields.io/badge/%E7%82%B9%E5%87%BB%E5%AE%89%E8%A3%85-Tampermonkey-2ea44f?style=for-the-badge)](https://raw.githubusercontent.com/BlackV5/Github-Enhancement/main/Github-Enhancement-High-Speed-Download.user.js)
+[![点击安装到 Tampermonkey](https://img.shields.io/badge/%E7%82%B9%E5%87%BB%E5%AE%89%E8%A3%85-Tampermonkey-2ea44f?style=for-the-badge)](https://raw.githubusercontent.com/BlackV5/Github-Enhancement/refs/heads/main/Github-Enhancement-High-Speed-Download.user.js)
 
 一个基于 [gh-proxy.org](https://gh-proxy.org) 的 GitHub 高速下载油猴脚本，支持 Release、Code(ZIP)、Raw、Git Clone 等链接的加速，并支持自定义加速源和 GitHub 自动更新。
 
@@ -20,7 +20,7 @@
 2. 点击页面顶部的「点击安装」按钮，或直接打开下面的 Raw 地址；Tampermonkey 会自动弹出安装页面：
 
 ```text
-https://raw.githubusercontent.com/BlackV5/Github-Enhancement/main/Github-Enhancement-High-Speed-Download.user.js
+https://raw.githubusercontent.com/BlackV5/Github-Enhancement/refs/heads/main/Github-Enhancement-High-Speed-Download.user.js
 ```
 
 3. 在安装页面点击「安装」即可；打开 GitHub 仓库页面后脚本自动生效，点击 Tampermonkey 扩展图标可以看到脚本菜单
@@ -45,7 +45,7 @@ https://raw.githubusercontent.com/BlackV5/Github-Enhancement/main/Github-Enhance
 脚本头部已配置 `@updateURL` 和 `@downloadURL`，均指向本仓库 `main` 分支的 Raw 文件：
 
 ```text
-https://raw.githubusercontent.com/BlackV5/Github-Enhancement/main/Github-Enhancement-High-Speed-Download.user.js
+https://raw.githubusercontent.com/BlackV5/Github-Enhancement/refs/heads/main/Github-Enhancement-High-Speed-Download.user.js
 ```
 
 当你在仓库中更新脚本并推送后：
@@ -55,6 +55,8 @@ https://raw.githubusercontent.com/BlackV5/Github-Enhancement/main/Github-Enhance
 3. 已安装脚本的 Tampermonkey 会按 `@updateURL` 定期检查并自动更新到新版本
 
 > 注意：`@version` 不变时油猴不会触发更新；如果使用其他默认分支名，请同步修改 `@updateURL`、`@downloadURL` 中的 `main` 以及安装链接。
+>
+> GitHub Raw 存在约 5 分钟的 CDN 缓存；推送后如果安装页仍显示旧版本，请等待几分钟或使用带 `refs/heads/main` 的 Raw 地址刷新。
 
 ## 使用说明
 
