@@ -40,21 +40,6 @@ https://raw.githubusercontent.com/BlackV5/Github-Enhancement/main/Github-Enhance
 | `cdn` | `https://cdn.gh-proxy.org/{url}` |
 <!-- PROXY_SOURCES:END -->
 
-## 仓库地址配置
-
-脚本头部已配置本仓库地址（`BlackV5/Github-Enhancement`），正常使用无需修改。
-
-如果你 Fork 或重命名了仓库，可在仓库根目录执行（PowerShell）：
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\setup-github.ps1 -Owner <你的GitHub用户名> -Repo <仓库名>
-```
-
-脚本会自动更新油猴脚本头部地址和 `README.md` 中的安装链接。也可以手动替换以下位置：
-
-- `Github-Enhancement-High-Speed-Download.user.js` 中的 `@homepageURL`、`@supportURL`、`@downloadURL`、`@updateURL`
-- `README.md` 中的安装链接
-
 ## GitHub 同步更新说明
 
 脚本头部已配置 `@updateURL` 和 `@downloadURL`，均指向本仓库 `main` 分支的 Raw 文件：
