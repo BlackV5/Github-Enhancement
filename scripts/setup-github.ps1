@@ -16,6 +16,14 @@ $targets = @(
     (Join-Path $root 'README.md')
 )
 $utf8 = New-Object System.Text.UTF8Encoding($false)
+$userscript = $targets[0]
+$userscriptText = [System.IO.File]::ReadAllText($userscript, $utf8)
+if ($userscriptText -match '@homepageURL\s+https://github\.com/([^/\s]+)/([^/\s]+)') {
+    $oldOwner = $Matches[1]
+    $oldRepo = $Matches[2]
+} else {
+    throw 'Cannot find current repository from @homepageURL in userscript'
+}
 
 foreach ($file in $targets) {
     if (-not (Test-Path -LiteralPath $file)) {
@@ -23,6 +31,7 @@ foreach ($file in $targets) {
     }
     $text = [System.IO.File]::ReadAllText($file, $utf8)
     $text = $text.Replace('YOUR_GITHUB_USERNAME', $Owner).Replace('YOUR_REPO_NAME', $Repo)
+    $text = $text.Replace("$oldOwner/$oldRepo", "$Owner/$Repo")
     [System.IO.File]::WriteAllText($file, $text, $utf8)
 }
 

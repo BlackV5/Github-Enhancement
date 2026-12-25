@@ -18,3 +18,6 @@ jobs:
 
       - name: Check userscript syntax
         run: node --check Github-Enhancement-High-Speed-Download.user.js
+
+      - name: Check README proxy sources are in sync
+        run: node scripts/sync-readme-sources.mjs --check
