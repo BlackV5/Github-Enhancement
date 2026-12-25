@@ -4,7 +4,8 @@
 // @name:zh-TW   Github 增強 - 高速下載 (gh-proxy)
 // @name:ru      Улучшение GitHub – быстрое скачивание (gh-proxy)
 // @namespace    local.gh-proxy.github-enhancement
-// @version      1.0.0
+// @version      1.0.1
+// @author       BlackV5
 // @description  High-speed download of Git Clone/SSH, Release, Raw, Code(ZIP) and other files, quick download of single files in project list (☁)
 // @description:zh-CN  高速下载 Git Clone/SSH、Release、Raw、Code(ZIP) 等文件、项目列表单文件快捷下载 (☁)
 // @description:zh-TW  高速下載 Git Clone/SSH、Release、Raw、Code(ZIP) 等文件、項目列表單文件快捷下載 (☁)
