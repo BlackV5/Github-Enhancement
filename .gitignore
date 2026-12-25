@@ -1,0 +1,11 @@
+# 原始脚本备份，不纳入 Git 仓库
+65763e10-03eb-41af-865a-d01fe2a0ee65.txt
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+.vscode/
